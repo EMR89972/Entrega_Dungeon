@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EricMarchanteRios\\Desktop\\Entrerga_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69042F4A-DCB5-432A-A49E-1485B470D5FD}|Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.vcxproj|C:\\Users\\EricMarchanteRios\\Desktop\\Entrerga_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{69042F4A-DCB5-432A-A49E-1485B470D5FD}|Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.vcxproj|solutionrelative:Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Entrega_Programacion_Dungeon.cpp",
+              "DocumentMoniker": "C:\\Users\\EricMarchanteRios\\Desktop\\Entrerga_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp",
+              "RelativeDocumentMoniker": "Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp",
+              "ToolTip": "C:\\Users\\EricMarchanteRios\\Desktop\\Entrerga_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp",
+              "RelativeToolTip": "Entrega_Programacion_Dungeon\\Entrega_Programacion_Dungeon.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-11T07:32:59.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

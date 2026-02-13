@@ -1,0 +1,7 @@
+# Objetos del juego
+#Los comentarios no se leeran 
+EspadaOxidada 0.10   # Un arma vieja
+EscudoAntiguo 0.15   # Defensa básica
+AmuletoSagrado 0.20  # Objeto mágico
+PocionFuerza 0.25    # Aumenta fuerza
+AnilloDelGuerrero 0.30 # Muy poderoso
